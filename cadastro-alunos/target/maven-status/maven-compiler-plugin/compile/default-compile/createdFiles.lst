@@ -1,0 +1,4 @@
+br\com\escola\cadastro_alunos\repository\AlunoRepository.class
+br\com\escola\cadastro_alunos\model\Aluno.class
+br\com\escola\cadastro_alunos\CadastroAlunosApplication.class
+br\com\escola\cadastro_alunos\controller\AlunoController.class
